@@ -1,0 +1,37 @@
+SHIFTDROP LOCAL V2.9 - FLUID
+
+Versao completa com as correcoes assincronas aplicadas.
+
+USO
+1. Clique e comece a arrastar o arquivo com o botao esquerdo.
+2. Somente depois que o arraste comecar, mantenha CTRL.
+3. Solte sobre uma opcao.
+4. O menu fecha imediatamente e a conversao continua em segundo plano.
+
+POR QUE CTRL
+Shift pode selecionar um intervalo de arquivos no Explorador. Ctrl foi escolhido como gatilho. Para nao alternar a selecao, pressione Ctrl apenas depois de iniciar o arraste.
+
+FLUIDEZ E ESTABILIDADE
+- Conversoes executadas por workers ocultos e separados.
+- Interface nunca espera Word, Excel, PowerPoint, PDF ou imagens terminarem.
+- Fila exclusiva para documentos Office, evitando conflitos simultaneos do LibreOffice.
+- PDFs e imagens podem processar em paralelo.
+- Apenas uma instancia do ShiftDrop pode ficar na bandeja.
+- Nenhuma janela do PowerShell permanece aberta.
+- Notificacao ao iniciar e ao concluir.
+- Destino preso internamente ao botao para impedir erros falsos.
+
+INSTALACAO
+1. Encerre versoes antigas na bandeja.
+2. Extraia esta pasta em um novo local.
+3. Execute Desbloquear_e_Iniciar.bat uma vez.
+4. Se necessario, execute Instalar_Dependencias.bat.
+5. Depois use Iniciar_ShiftDrop.vbs ou Iniciar_ShiftDrop.bat.
+6. Nao execute ShiftDrop.ps1 diretamente.
+
+AUTORIA INTERNA
+Concebido, idealizado e desenvolvido por Jean Lucca Machado da Silva.
+Portfolio: https://jeanluccasilva.github.io/pitch-pessoal-main/
+GitHub: https://github.com/Jeanluccasilva
+LinkedIn: https://www.linkedin.com/in/jean-lucca-machado-da-silva-28a39a177/
+A autoria permanece registrada no codigo e nos textos, sem aparecer na interface.
